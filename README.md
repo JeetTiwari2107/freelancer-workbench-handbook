@@ -792,6 +792,21 @@ The earlier shared helper audit found three underlying defects; targeted fixes p
 
 The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Existing marketplace listings have been verified; new versions can require marketplace review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
 
+### Workbench Pro — what you can deliver
+
+Workbench Pro is a structured AI-assisted delivery toolkit for independent professionals, teams and product builders. Give it a scoped task, authorized inputs and what a successful result should look like. It selects relevant specialist workflows, develops the output, checks material facts and quality, and produces a usable handoff. Long tasks can continue from verified checkpoints rather than repeatedly reconstructing work. It supports project-scale files and datasets with bounded inspection and resumable processing where the host supports it.
+
+| Use case | Practical output |
+| --- | --- |
+| Websites and mobile/desktop apps | Responsive UI and functional prototypes, accessible navigation and interactions, security and performance review, test results and handoff. 60 conditional interface patterns include adaptive layout, motion, installable web apps and native-style corner geometry. |
+| Data & AI | Cleaned datasets, reproducible analyses, dashboard specifications, validation and source/units checks, large-file processing with scoped evidence. |
+| Business, market and financial research | Source-checked comparison, claim and evidence review, research report, assumptions and limitations; no guarantee of financial results. |
+| Creative, editorial and design | Original article concepts, researched drafts, documentation and visual assets; 17 image refinements for responsive crops, accessibility, color and export quality. |
+| Freelance and client delivery | Structured brief, scope and estimate, milestone acceptance, delivery QA and clear client handoff. |
+| Software, game and defensive security | Feature design, implementation/test plans, targeted debugging, authorized defensive security checks and release review. |
+
+The full private development workspace includes 31 workflow skill definitions and 16 specialist role profiles; the private ChatGPT/Codex plugin includes 16 packaged skills. Individual buyer editions include only the workflows stated in their own catalogues, not the entire private workspace. The 0.4.3 private candidate recorded 344 passing local checks with 3 environment-dependent skips. Actual output and speed depend on available tools, source data, model and task; no guarantee of automated production readiness or fixed token savings. Workbench Pro does not sell ChatGPT accounts, access, credits or hosted computation; it provides reusable workflows and implementation services. Public handbook remains a guide and catalogue preview; premium workflow source stays private.
+
 ### Workbench Pro 0.4.3 adaptive design update (27 December 2026)
 
 The private cumulative workspace edition adds risk-based routing, revision-aware context reuse, optional compact scheduling output, 60 conditional interface patterns and 17 image refinements. It retains native provider caching and the original conditional release controls, without requiring new agents, services, or universal features. Local validation: 344 passes, 3 environment-dependent skips, no failures; native token/latency and real-device app metrics remain unmeasured. Commercial edition compatibility and version remain separate; no premium source is included in this public-facing note.
