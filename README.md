@@ -3,7 +3,7 @@
 
 Start with a real customer problem, choose the right tools, build proof, and deliver work people can trust. This public handbook is designed for freelancers and independent builders working across software, data, AI, design, game development, business, financial research, writing, cloud and other professional domains.
 
-**What you can read here:** the complete starting guide, opportunity research, practical tool directory and setup tutorials, plus previews of the specialist agent and skill catalogue. The executable agents, skill instructions, internal orchestration and new premium source are deliberately not distributed here. The next commercial edition is in development; marketplace availability has not yet been confirmed.
+**What you can read here:** the complete starting guide, opportunity research, practical tool directory and setup tutorials, plus previews of the specialist agent and skill catalogue. The executable agents, skill instructions, internal orchestration and new premium source are deliberately not distributed here. The commercial edition has existing Agensi skill listings and Contra role packs. Availability and version approval vary by marketplace; this handbook does not distribute the paid source.
 
 > Read the guide without buying anything. Pick one service and one or two channels rather than subscribing to dozens of tools.
 
@@ -779,7 +779,7 @@ The public handbook remains an educational guide under its stated license. Workb
 
 The earlier shared helper audit found three underlying defects; targeted fixes passed 34 deterministic regression checks. Local synthetic large-data tests have exercised bounded hashing, CSV validation and dependency graphs, but these do not establish hosted upload limits, simultaneous buyer capacity, security isolation, model speed or billed token savings. Native tool availability, workspace policy, plan limits, and authorized data access must be checked in each session. No guaranteed performance, income, error-free output or platform endorsement is claimed.
 
-### Planned role-specific commercial packages
+### Role-specific commercial packages
 
 | Package | Professional outcomes |
 |---|---|
@@ -790,7 +790,13 @@ The earlier shared helper audit found three underlying defects; targeted fixes p
 | Research & Data | Source and claim validation, business/financial research, large-file and dataset checks, reproducible analysis and reporting |
 | Complete | Combined professional skill set and optional platform-native coordination |
 
-The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Marketplace listing and buyer delivery remain subject to review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
+The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Existing marketplace listings have been verified; new versions can require marketplace review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
+
+### Workbench Pro 0.4.1 layered upgrade (26 December 2026)
+
+The 0.4.1 candidate was independently checked locally: 168 deterministic tests and 3,247 archive integrity, safe-path, manifest and exact-payload checks across 34 ZIPs passed. The builder also reported 753 local packaging/regression checks; these counts are not additive unique tests. These results do not establish native hosted runtime behavior, real-world production security, token or throughput savings, or installation on all five accounts. Agensi's existing 0.3.2 listings remain live; Contra and private plugin version updates are in progress, not confirmed released here.
+
+The upgrade is designed for practical layered work: preflight required inputs and available skills, assign scoped ownership and parallel interfaces, isolate failures, integrate against explicit contracts, verify evidence and deliverables, and preserve concise handoffs. For creative images, video, sound, and games, review art direction, composition, realism or intended style, materials, lighting, color, and final quality, respecting source rights. For development, use requirements, narrow implementation, reproducible bug reports, relevant tests and regression review. For authorized defensive security and data evaluation, validate inputs, permissions and handling; independently check outputs, findings, remediation and retests. For research and large work, use bounded source-linked retrieval and checkpointing before adding heavier infrastructure. Repeated friction can prompt evidence-based improvements to prompts or reusable skills, with independent validation and approval before release; no automatic self-modification or default RAG stack. Routine tasks need only the relevant skill.
 
 ### Platform-native workflows
 
