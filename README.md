@@ -792,6 +792,10 @@ The earlier shared helper audit found three underlying defects; targeted fixes p
 
 The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Existing marketplace listings have been verified; new versions can require marketplace review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
 
+### Workbench Pro 0.4.3 adaptive design update (27 December 2026)
+
+The private cumulative workspace edition adds risk-based routing, revision-aware context reuse, optional compact scheduling output, 60 conditional interface patterns and 17 image refinements. It retains native provider caching and the original conditional release controls, without requiring new agents, services, or universal features. Local validation: 344 passes, 3 environment-dependent skips, no failures; native token/latency and real-device app metrics remain unmeasured. Commercial edition compatibility and version remain separate; no premium source is included in this public-facing note.
+
 ### Workbench Pro 0.4.2 workflow update (27 December 2026)
 
 The cumulative private workspace edition now uses one on-demand router, targeted context retrieval, priority-aware work queues, independent checks for consequential tasks, and conditional engineering and research guidance. Small tasks stay direct; larger tasks use only the relevant specialists. Local validation recorded 321 passing cases and 3 environment-dependent skips, with no failures. Native model response latency, token usage and paid-plan compatibility are not established by these tests. Commercial listings retain their existing version until each package is separately validated. No premium implementation is included in the public handbook.
