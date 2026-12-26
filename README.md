@@ -792,6 +792,10 @@ The earlier shared helper audit found three underlying defects; targeted fixes p
 
 The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Existing marketplace listings have been verified; new versions can require marketplace review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
 
+### Workbench Pro 0.4.2 workflow update (27 December 2026)
+
+The cumulative private workspace edition now uses one on-demand router, targeted context retrieval, priority-aware work queues, independent checks for consequential tasks, and conditional engineering and research guidance. Small tasks stay direct; larger tasks use only the relevant specialists. Local validation recorded 321 passing cases and 3 environment-dependent skips, with no failures. Native model response latency, token usage and paid-plan compatibility are not established by these tests. Commercial listings retain their existing version until each package is separately validated. No premium implementation is included in the public handbook.
+
 ### Workbench Pro 0.4.1 layered upgrade (26 December 2026)
 
 The 0.4.1 candidate was independently checked locally: 168 deterministic tests and 3,247 archive integrity, safe-path, manifest and exact-payload checks across 34 ZIPs passed. The builder also reported 753 local packaging/regression checks; these counts are not additive unique tests. These results do not establish native hosted runtime behavior, real-world production security, token or throughput savings, or installation on all five accounts. Agensi's existing 0.3.2 listings remain live; Contra and private plugin version updates are in progress, not confirmed released here.
