@@ -15,6 +15,7 @@ Start with a real customer problem, choose the right tools, build proof, and del
 - [Tool setup field guides](#tool-setup-field-guides)
 - [AI and integrations](#ai-and-integrations)
 - [Agent and skill catalogue previews](#agent-and-skill-catalogue-previews)
+- [Workbench Pro: edition catalogue and platform guide](#workbench-pro-edition-catalogue-and-platform-guide)
 - [Rights and limitations](#rights-and-limitations)
 
 The earlier research was checked on 26 December 2026. Pricing, geography, eligibility and terms change; consult the linked official sources before acting. No platform guarantees paid work, and no service is endorsed merely because it is listed.
@@ -762,6 +763,50 @@ The original workbench described these specialist capabilities. These are summar
 
 ### Commercial edition
 The new commercial Workbench will support reusable, role-based workflows and documented checks across different tasks. It will be made available only when it is ready for buyers. No listing or compatibility claim is made before verification.
+
+## Workbench Pro: edition catalogue and platform guide
+
+The public handbook remains an educational guide under its stated license. Workbench Pro is a separate commercial toolkit designed for independent, platform-native operation, with optional owner-approved handoffs. The paid workflow source, private configuration and native role definitions are not distributed in this repository.
+
+### Edition status
+
+| Edition | Intended use | Verified status |
+|---|---|---|
+| Public Freelancer Workbench handbook | Freelancing fundamentals, opportunities, tool references, and role previews | Public documentation, not executable agent software |
+| Workbench Pro for ChatGPT and Codex (0.3.2) | Scoped research, client delivery, software and game development, data checks, writing and creative work | Private plugin updated, local adapter tested; synthetic ChatGPT behavioral trial passed |
+| Workbench Pro for Claude Chat (0.3.2) | Reusable chat skills with a Claude-specific workflow adapter | Private skill import and synthetic Claude Chat tests passed, including a refined evidence-count guard |
+| Workbench Pro Code (0.4.0) | Separate native Claude Code edition for eligible paid plans, including Pro and higher tiers | 23 skill definitions, 22 native role definitions and two optional review workflows prepared; 148 static checks and five isolated mock tests passed. Real paid Claude Code execution has not been tested. |
+
+The earlier shared helper audit found three underlying defects; targeted fixes passed 34 deterministic regression checks. Local synthetic large-data tests have exercised bounded hashing, CSV validation and dependency graphs, but these do not establish hosted upload limits, simultaneous buyer capacity, security isolation, model speed or billed token savings. Native tool availability, workspace policy, plan limits, and authorized data access must be checked in each session. No guaranteed performance, income, error-free output or platform endorsement is claimed.
+
+### Planned role-specific commercial packages
+
+| Package | Professional outcomes |
+|---|---|
+| Freelancer | Client discovery, scope and quote preparation, milestone coordination, acceptance and delivery |
+| Software Developer | Product and code planning, scoped implementation, test/review, defensive quality and release handoff |
+| Game Developer | Prototyping, licensed asset workflows, creative direction, playtest criteria and technical QA |
+| Creative & Editorial | Research-led articles, blogs and posts, design/media/document work, original concepts and marketing |
+| Research & Data | Source and claim validation, business/financial research, large-file and dataset checks, reproducible analysis and reporting |
+| Complete | Combined professional skill set and optional platform-native coordination |
+
+The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Marketplace listing and buyer delivery remain subject to review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
+
+### Platform-native workflows
+
+- **ChatGPT and Codex:** designed to use available chat, data analysis, documents, workspace plugins and authorized coding environments; no second model provider required. Routine tasks should use only the relevant skill.
+- **Claude Chat:** designed for supported custom skills and file capabilities. Hosted tools do not imply access to a user's whole computer.
+- **Claude Code (paid-plan native edition):** specialized subagents, scope-aware file and data workflows, separate worktree/review planning, evidence-led research/editorial work, creative/game QA, approved schedule planning and runtime evaluation. Optional dynamic workflows are bounded and review-only. Actual native tools and eligibility vary by current plan, client and organization settings. Workflows do not automatically install software, grant access, create recurring tasks, publish, spend or bypass permission prompts. Unsupported runtime capabilities are reported as held or not run.
+
+Optional cross-platform handoff uses a minimal owner-reviewed, revisioned record of goal, relevant evidence, acceptance status and unresolved questions. A handoff cannot grant access or validate itself. No automatic chat-history synchronization or transfer of raw private files, credentials or confidential client information.
+
+### Open-source contributions and references
+
+Workbench includes two deliberately scoped adaptations in the planned native Claude Code edition: a manually invoked evidence-verification skill adapted from [Superpowers (MIT)](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE) and a read-only documentation review role adapted from the [Anthropic PR Review Toolkit (Apache 2.0)](https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/pr-review-toolkit/LICENSE). These contributions keep their original licenses, attribution and notices; they are not represented as exclusive Workbench IP. No automatic installation of the upstream tools is required. Other public projects were evaluated as references rather than bundled indiscriminately.
+
+Host references reviewed 26 December 2026: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [Plugins in ChatGPT and Codex](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt), [Codex plan access](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Claude Code setup](https://code.claude.com/docs/en/setup), [subagents](https://code.claude.com/docs/en/sub-agents), [dynamic workflows](https://code.claude.com/docs/en/workflows), [plugin evaluation](https://code.claude.com/docs/en/plugin-evals). Feature entitlements and product behavior can change; check current official documentation.
+
+This guide is independent of the platform providers and is not an executable package, certification, marketplace approval or promise of commercial availability.
 
 ## Rights and limitations
 The public handbook preserves the original educational research and its MIT notice; see [LICENSE](LICENSE). Earlier MIT releases keep the permissions under which they were made available. New private commercial source, unpublished prompts and workflow logic are not included or granted by this handbook. Third-party tools, names, logos, APIs, services, documentation and assets remain subject to their own licenses and terms. Any branded examples are references, not endorsements. Fictional examples are not actual client work, proven earnings or an investment recommendation.
