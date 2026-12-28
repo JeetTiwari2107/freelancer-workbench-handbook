@@ -3,7 +3,7 @@
 
 Start with a real customer problem, choose the right tools, build proof, and deliver work people can trust. This public handbook is designed for freelancers and independent builders working across software, data, AI, design, game development, business, financial research, writing, cloud and other professional domains.
 
-**What you can read here:** the complete starting guide, opportunity research, practical tool directory and setup tutorials, plus previews of the specialist agent and skill catalogue. The executable agents, skill instructions, internal orchestration and new premium source are deliberately not distributed here. The commercial edition has existing Agensi skill listings and Contra role packs. Availability and version approval vary by marketplace; this handbook does not distribute the paid source.
+**Inside this handbook** you’ll find a starting guide, opportunity research, tool tutorials and examples of specialist workflows. Workbench Pro is the separate commercial toolkit. Check the specific Agensi or Contra listing for included files, supported platforms and setup services. The public repository contains the guide and examples only.
 
 > Read the guide without buying anything. Pick one service and one or two channels rather than subscribing to dozens of tools.
 
@@ -768,7 +768,26 @@ The new commercial Workbench will support reusable, role-based workflows and doc
 
 The public handbook remains an educational guide under its stated license. Workbench Pro is a separate commercial toolkit designed for independent, platform-native operation, with optional owner-approved handoffs. The paid workflow source, private configuration and native role definitions are not distributed in this repository.
 
-### Edition status
+### Try it on a client brief
+
+A shop owner asks, “Can we launch our support chatbot on Friday?” Start with the decision the client needs and the evidence available today.
+
+| What you have | Useful next step | What to give the client |
+|---|---|---|
+| One sentence and a deadline | Clarify audience, languages, data access, support hours and who accepts the work | Open questions and a proposed first milestone |
+| A mobile mockup | Check reading order, keyboard access, interrupted replies and the route to a person | Annotated screens and the interactions still to test |
+| A working assistant | Check answers against the current catalogue and policies. Include unknown answers, changing orders and handoff failures | A short record of supported answers, mistakes and unresolved risks |
+| A release with changed sign-in | Match code review, access checks, rights evidence and independent acceptance to the exact build | A launch decision and the smallest remaining checks |
+
+**Reusable brief**
+
+> Review the attached delivery against the agreed scope. Identify what the evidence supports, which checks belong to a different version and what still blocks handoff. Give me a client-ready decision in 150 words. Keep the material private and ask before taking external action.
+
+### Which edition do I need?
+
+Use this handbook for examples and planning. Choose a specialist pack for a recurring deliverable or a setup service when you need help fitting the workflow to a team. Check the listing for the host, dependencies, included roles, files and support. A host subscription, model usage and cloud services are separate.
+
+### Edition history
 
 | Edition | Intended use | Verified status |
 |---|---|---|
@@ -805,7 +824,13 @@ Workbench Pro is a structured AI-assisted delivery toolkit for independent profe
 | Freelance and client delivery | Structured brief, scope and estimate, milestone acceptance, delivery QA and clear client handoff. |
 | Software, game and defensive security | Feature design, implementation/test plans, targeted debugging, authorized defensive security checks and release review. |
 
-The full private development workspace includes 31 workflow skill definitions and 16 specialist role profiles; the private ChatGPT/Codex plugin includes 16 packaged skills. Individual buyer editions include only the workflows stated in their own catalogues, not the entire private workspace. The 0.4.3 private candidate recorded 344 passing local checks with 3 environment-dependent skips. Actual output and speed depend on available tools, source data, model and task; no guarantee of automated production readiness or fixed token savings. Workbench Pro does not sell ChatGPT accounts, access, credits or hosted computation; it provides reusable workflows and implementation services. Public handbook remains a guide and catalogue preview; premium workflow source stays private.
+### Workbench Pro routing update · 0.4.26
+
+The private Codex edition includes 17 packaged skills. A simple edit can stay with one person. For a public software handoff, the workflow asks for independent acceptance, defensive security checks and a review of permissions and rights. Changed code also needs technical review. If a receipt is missing, the affected decision stays open while unrelated work can continue.
+
+For website assistants, the workflow covers conversation context, recovery from interrupted replies, accessible controls, and consent before sharing a summary with support. A scripted FAQ can use fixed examples. A model-backed assistant also needs evidence that answers follow the source material.
+
+These are development notes for the private edition. Buyer packages differ by listing. A selected role alone provides no evidence that a check ran. Timing and model usage vary by host, task and available context.
 
 ### Workbench Pro 0.4.3 adaptive design update (27 December 2026)
 
