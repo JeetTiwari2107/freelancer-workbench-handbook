@@ -862,6 +862,17 @@ Host references reviewed 26 December 2026: [Skills in ChatGPT](https://help.open
 
 This guide is independent of the platform providers and is not an executable package, certification, marketplace approval or promise of commercial availability.
 
+## How to verify a small delivery
+
+Start with one outcome a buyer can check. For a speech feature, that might be a transcript that preserves a name, an amount and the final sentence. Keep the original recording private and use only material cleared for the test.
+
+1. Give one person or agent ownership of each change. Share the revision, acceptance criteria and relevant examples. Leave unrelated client files out.
+2. Compare the current version and proposed change on identical inputs. Record preparation time separately from processing time. Check short clips, mixed languages and long pauses. Read the translated result for missing details.
+3. Have a second reviewer inspect failures and confirm that the public download contains only the agreed files. Preserve disagreements for review.
+4. Record the tested revision, remaining limitations and rollback point. Obtain approval for the intended destination before releasing. Check the published result against the reviewed build.
+
+For a dashboard, repeat the same exercise with one filter, one independently computed rank and one exported row. Use clearly labeled synthetic examples until redistribution rights are confirmed.
+
 ## Rights and limitations
 The public handbook preserves the original educational research and its MIT notice; see [LICENSE](LICENSE). Earlier MIT releases keep the permissions under which they were made available. New private commercial source, unpublished prompts and workflow logic are not included or granted by this handbook. Third-party tools, names, logos, APIs, services, documentation and assets remain subject to their own licenses and terms. Any branded examples are references, not endorsements. Fictional examples are not actual client work, proven earnings or an investment recommendation.
 
