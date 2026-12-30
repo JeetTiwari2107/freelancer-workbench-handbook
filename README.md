@@ -62,6 +62,14 @@ Agree written scope and funded milestones/payment protection, currency, delivera
 ### 4. Execute with a lean AI team
 Start from the client's brief and source evidence; use an assistant only when useful. Check consent to AI tools and data egress. Research primary evidence, define minimal architecture/feature cards, checkpoint requirement IDs and approved paths, create baseline, test actual artifact and negative cases, selectively repair, independent review, owner approval. For non-software work, only applicable controls: backups, upload safety, accessibility, provenance and deliverable quality. Don't create distributed infrastructure on a document task.
 
+### Hand off a project without repeating work
+
+Write down the task, owner, source revision, last verified result and next action. For example, a dashboard's export may be waiting for corrected data while keyboard navigation can still be checked. Keep those tasks separate. When a teammate returns, check the current owner and evidence before starting either task.
+
+Teams can keep an approved summary in a private GitHub repository. Leave out private conversations, customer records, secrets and unpublished source. Your task tracker remains the place to confirm ownership.
+
+The commercial Workbench Pro toolkit includes an optional reader for a single private project note at a pinned revision. Check the individual listing for supported tools and included files. This handbook remains free.
+
 ### Worked fictional examples
 - Frontend landing page: use audience, device and content constraints; simple HTML/CSS if enough. Check actual keyboard, touch, responsiveness 320/390/768/1440, working buttons, contrast, loading/empty states, test output. Owner reviews visual draft before deploy. No unsupported traffic claims.
 - Analyst: fabricated region/order/returns table. Define return rate = returns/orders, check zero denominators and missing data, reconcile totals, units and source. Provide editable workbook and dictionary. Don't infer causation from descriptive charts.
