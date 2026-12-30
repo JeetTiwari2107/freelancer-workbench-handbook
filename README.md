@@ -12,7 +12,7 @@ Start with a real customer problem, choose the right tools, build proof, and del
 3. Build a sample with fictional data. Show the input, the result and one limitation before asking for access to client material.
 4. Deliver the working file with a short walkthrough, a verification checklist and a clear boundary for revisions.
 
-**Want help applying this workflow?** [Request a scoped AI workflow setup and handoff on Contra](https://contra.com/s/EqFmbgRe-workbench-pro-or-ai-workflow-setup-and-handoff). GPT Workbench Pro is a separate paid toolkit for planning, specialist selection and review. [Ask about available editions on Contra](https://contra.com/jeet_tiwari_fxevwdnn). Confirm platform support and included files before purchasing. The complete handbook below is free.
+**Get Workbench Pro:** [Buy the paid Workbench Pro kits on Contra](https://contra.com/jeet_tiwari_fxevwdnn/products) or [browse individual Workbench Pro skills on Agensi](https://www.agensi.io/creators/jeet2107). [Request scoped setup and handoff on Contra](https://contra.com/s/EqFmbgRe-workbench-pro-or-ai-workflow-setup-and-handoff). The handbook remains free. Check the listing for platform support, included files, price and availability before buying.
 
 ## Contents
 - [Start freelancing](#start-freelancing)
@@ -66,9 +66,7 @@ Start from the client's brief and source evidence; use an assistant only when us
 
 Write down the task, owner, source revision, last verified result and next action. For example, a dashboard's export may be waiting for corrected data while keyboard navigation can still be checked. Keep those tasks separate. When a teammate returns, check the current owner and evidence before starting either task.
 
-Teams can keep an approved summary in a private GitHub repository. Leave out private conversations, customer records, secrets and unpublished source. Your task tracker remains the place to confirm ownership.
-
-The commercial Workbench Pro toolkit includes an optional reader for a single private project note at a pinned revision. Check the individual listing for supported tools and included files. This handbook remains free.
+Use an authorized shared project record and leave out private conversations, customer records, secrets and unpublished source. Check the current owner and approved evidence before continuing. Workbench Pro helps teams organize deliverables and handoffs; see the paid listing for included capabilities.
 
 ### Worked fictional examples
 - Frontend landing page: use audience, device and content constraints; simple HTML/CSS if enough. Check actual keyboard, touch, responsiveness 320/390/768/1440, working buttons, contrast, loading/empty states, test output. Owner reviews visual draft before deploy. No unsupported traffic claims.
@@ -777,7 +775,7 @@ The original workbench described these specialist capabilities. These are summar
 | Writer | Draft source-grounded blogs, technical articles and platform-appropriate posts in the client's natural voice. |
 
 ### Commercial edition
-The new commercial Workbench will support reusable, role-based workflows and documented checks across different tasks. It will be made available only when it is ready for buyers. No listing or compatibility claim is made before verification.
+Workbench Pro is available as separate paid role-focused tools and kits. [Browse Workbench Pro products on Contra](https://contra.com/jeet_tiwari_fxevwdnn/products) and [individual skills on Agensi](https://www.agensi.io/creators/jeet2107). Check the actual listing for compatible hosts and what is included.
 
 ## Workbench Pro: edition catalogue and platform guide
 
@@ -802,16 +800,9 @@ A shop owner asks, “Can we launch our support chatbot on Friday?” Start with
 
 Use this handbook for examples and planning. Choose a specialist pack for a recurring deliverable or a setup service when you need help fitting the workflow to a team. Check the listing for the host, dependencies, included roles, files and support. A host subscription, model usage and cloud services are separate.
 
-### Edition history
+### Published editions
 
-| Edition | Intended use | Verified status |
-|---|---|---|
-| Public Freelancer Workbench handbook | Freelancing fundamentals, opportunities, tool references, and role previews | Public documentation, not executable agent software |
-| Workbench Pro for ChatGPT and Codex (0.3.2) | Scoped research, client delivery, software and game development, data checks, writing and creative work | Private plugin updated, local adapter tested; synthetic ChatGPT behavioral trial passed |
-| Workbench Pro for Claude Chat (0.3.2) | Reusable chat skills with a Claude-specific workflow adapter | Private skill import and synthetic Claude Chat tests passed, including a refined evidence-count guard |
-| Workbench Pro Code (0.4.0) | Separate native Claude Code edition for eligible paid plans, including Pro and higher tiers | 23 skill definitions, 22 native role definitions and two optional review workflows prepared; 148 static checks and five isolated mock tests passed. Real paid Claude Code execution has not been tested. |
-
-The earlier shared helper audit found three underlying defects; targeted fixes passed 34 deterministic regression checks. Local synthetic large-data tests have exercised bounded hashing, CSV validation and dependency graphs, but these do not establish hosted upload limits, simultaneous buyer capacity, security isolation, model speed or billed token savings. Native tool availability, workspace policy, plan limits, and authorized data access must be checked in each session. No guaranteed performance, income, error-free output or platform endorsement is claimed.
+The free handbook is educational, not executable software. The paid Contra catalog includes Freelance Delivery, Research & Data and Complete Builder kits for ChatGPT/Codex and Claude Code. Agensi provides individual specialist skills. Their listings are the source of truth for deliverables and supported environments. No platform endorsement, guaranteed performance, income, or error-free results is claimed.
 
 ### Role-specific commercial packages
 
@@ -824,7 +815,7 @@ The earlier shared helper audit found three underlying defects; targeted fixes p
 | Research & Data | Source and claim validation, business/financial research, large-file and dataset checks, reproducible analysis and reporting |
 | Complete | Combined professional skill set and optional platform-native coordination |
 
-The six native role package variants have been assembled separately for ChatGPT/Codex and Claude Code: 147 ChatGPT/Codex packaging checks and 277 Claude Code packaging checks passed, and five local mock workflow tests passed against the extracted Claude Code package. These are offline package and mock tests, not live paid-plan execution. Choose a role package where possible; the combined package is for broader needs, not a requirement to invoke every role. Existing marketplace listings have been verified; new versions can require marketplace review. Native provider subscriptions and usage limits are separate from commercial toolkit availability.
+Choose the paid package that fits your work; the combined package is for broader needs. [View the six paid kits on Contra](https://contra.com/jeet_tiwari_fxevwdnn/products). Native provider subscriptions and usage limits are separate.
 
 ### Workbench Pro — what you can deliver
 
@@ -832,42 +823,16 @@ Workbench Pro is a structured AI-assisted delivery toolkit for independent profe
 
 | Use case | Practical output |
 | --- | --- |
-| Websites and mobile/desktop apps | Responsive UI and functional prototypes, accessible navigation and interactions, security and performance review, test results and handoff. 60 conditional interface patterns include adaptive layout, motion, installable web apps and native-style corner geometry. |
+| Websites and mobile/desktop apps | Responsive interfaces, functional prototypes, accessible navigation and interaction, relevant quality checks and a clear handoff. |
 | Data & AI | Cleaned datasets, reproducible analyses, dashboard specifications, validation and source/units checks, large-file processing with scoped evidence. |
 | Business, market and financial research | Source-checked comparison, claim and evidence review, research report, assumptions and limitations; no guarantee of financial results. |
-| Creative, editorial and design | Original article concepts, researched drafts, documentation and visual assets; 17 image refinements for responsive crops, accessibility, color and export quality. |
+| Creative, editorial and design | Original article concepts, researched drafts, visual assets and documents, with applicable quality and accessibility checks. |
 | Freelance and client delivery | Structured brief, scope and estimate, milestone acceptance, delivery QA and clear client handoff. |
 | Software, game and defensive security | Feature design, implementation/test plans, targeted debugging, authorized defensive security checks and release review. |
 
-### Workbench Pro routing update · 0.4.26
+### Platform compatibility and responsible use
 
-The private Codex edition includes 17 packaged skills. A simple edit can stay with one person. For a public software handoff, the workflow asks for independent acceptance, defensive security checks and a review of permissions and rights. Changed code also needs technical review. If a receipt is missing, the affected decision stays open while unrelated work can continue.
-
-For website assistants, the workflow covers conversation context, recovery from interrupted replies, accessible controls, and consent before sharing a summary with support. A scripted FAQ can use fixed examples. A model-backed assistant also needs evidence that answers follow the source material.
-
-These are development notes for the private edition. Buyer packages differ by listing. A selected role alone provides no evidence that a check ran. Timing and model usage vary by host, task and available context.
-
-### Workbench Pro 0.4.3 adaptive design update (27 December 2026)
-
-The private cumulative workspace edition adds risk-based routing, revision-aware context reuse, optional compact scheduling output, 60 conditional interface patterns and 17 image refinements. It retains native provider caching and the original conditional release controls, without requiring new agents, services, or universal features. Local validation: 344 passes, 3 environment-dependent skips, no failures; native token/latency and real-device app metrics remain unmeasured. Commercial edition compatibility and version remain separate; no premium source is included in this public-facing note.
-
-### Workbench Pro 0.4.2 workflow update (27 December 2026)
-
-The cumulative private workspace edition now uses one on-demand router, targeted context retrieval, priority-aware work queues, independent checks for consequential tasks, and conditional engineering and research guidance. Small tasks stay direct; larger tasks use only the relevant specialists. Local validation recorded 321 passing cases and 3 environment-dependent skips, with no failures. Native model response latency, token usage and paid-plan compatibility are not established by these tests. Commercial listings retain their existing version until each package is separately validated. No premium implementation is included in the public handbook.
-
-### Workbench Pro 0.4.1 layered upgrade (26 December 2026)
-
-The 0.4.1 candidate was independently checked locally: 168 deterministic tests and 3,247 archive integrity, safe-path, manifest and exact-payload checks across 34 ZIPs passed. The builder also reported 753 local packaging/regression checks; these counts are not additive unique tests. These results do not establish native hosted runtime behavior, real-world production security, token or throughput savings, or installation on all five accounts. Agensi's existing 0.3.2 listings remain live; Contra and private plugin version updates are in progress, not confirmed released here.
-
-The upgrade is designed for practical layered work: preflight required inputs and available skills, assign scoped ownership and parallel interfaces, isolate failures, integrate against explicit contracts, verify evidence and deliverables, and preserve concise handoffs. For creative images, video, sound, and games, review art direction, composition, realism or intended style, materials, lighting, color, and final quality, respecting source rights. For development, use requirements, narrow implementation, reproducible bug reports, relevant tests and regression review. For authorized defensive security and data evaluation, validate inputs, permissions and handling; independently check outputs, findings, remediation and retests. For research and large work, use bounded source-linked retrieval and checkpointing before adding heavier infrastructure. Repeated friction can prompt evidence-based improvements to prompts or reusable skills, with independent validation and approval before release; no automatic self-modification or default RAG stack. Routine tasks need only the relevant skill.
-
-### Platform-native workflows
-
-- **ChatGPT and Codex:** designed to use available chat, data analysis, documents, workspace plugins and authorized coding environments; no second model provider required. Routine tasks should use only the relevant skill.
-- **Claude Chat:** designed for supported custom skills and file capabilities. Hosted tools do not imply access to a user's whole computer.
-- **Claude Code (paid-plan native edition):** specialized subagents, scope-aware file and data workflows, separate worktree/review planning, evidence-led research/editorial work, creative/game QA, approved schedule planning and runtime evaluation. Optional dynamic workflows are bounded and review-only. Actual native tools and eligibility vary by current plan, client and organization settings. Workflows do not automatically install software, grant access, create recurring tasks, publish, spend or bypass permission prompts. Unsupported runtime capabilities are reported as held or not run.
-
-Optional cross-platform handoff uses a minimal owner-reviewed, revisioned record of goal, relevant evidence, acceptance status and unresolved questions. A handoff cannot grant access or validate itself. No automatic chat-history synchronization or transfer of raw private files, credentials or confidential client information.
+The paid product listing describes supported tools and available files. Actual features depend on the buyer's host, plan, permissions and available capabilities. Workbench Pro helps structure the work and its verification; it is not a hosted service, a promise of live execution, or an authorization to access private data, agree costs, contact others, or publish. Keep your own private information and customer materials within authorized boundaries.
 
 ### Open-source contributions and references
 
