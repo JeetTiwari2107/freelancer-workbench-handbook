@@ -12,7 +12,7 @@ Start with a real customer problem, choose the right tools, build proof, and del
 3. Build a sample with fictional data. Show the input, the result and one limitation before asking for access to client material.
 4. Deliver the working file with a short walkthrough, a verification checklist and a clear boundary for revisions.
 
-**Want help applying this workflow?** GPT Workbench Pro is a separate paid toolkit for planning, specialist selection and review. [Ask Jeet about available editions on Contra](https://contra.com/jeet_tiwari_fxevwdnn). Confirm platform support and included files before purchasing. The complete handbook below is free.
+**Want help applying this workflow?** [Request a scoped AI workflow setup and handoff on Contra](https://contra.com/s/EqFmbgRe-workbench-pro-or-ai-workflow-setup-and-handoff). GPT Workbench Pro is a separate paid toolkit for planning, specialist selection and review. [Ask about available editions on Contra](https://contra.com/jeet_tiwari_fxevwdnn). Confirm platform support and included files before purchasing. The complete handbook below is free.
 
 ## Contents
 - [Start freelancing](#start-freelancing)
