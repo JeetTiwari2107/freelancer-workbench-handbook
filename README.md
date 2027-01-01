@@ -804,6 +804,12 @@ Use this handbook for examples and planning. Choose a specialist pack for a recu
 
 The free handbook is educational, not executable software. The paid Contra catalog includes Freelance Delivery, Research & Data and Complete Builder kits for ChatGPT/Codex and Claude Code. Agensi provides individual specialist skills. Their listings are the source of truth for deliverables and supported environments. No platform endorsement, guaranteed performance, income, or error-free results is claimed.
 
+| Kit | ChatGPT/Codex | Claude Code |
+| --- | --- | --- |
+| Freelance Delivery | $29 · [Contra](https://contra.com/products/oyAcWI0X) · [Agensi](https://agensi.io/skills/workbench-pro-freelance-delivery-chatgpt-codex) | $29 · [Contra](https://contra.com/products/ACKSGkWj) · [Agensi](https://agensi.io/skills/workbench-pro-freelance-delivery-claude-code) |
+| Research & Data | $39 · [Contra](https://contra.com/products/sOcYjK4z) · [Agensi](https://agensi.io/skills/workbench-pro-research-data-chatgpt-codex) | $39 · [Contra](https://contra.com/products/6xxEqoHQ) · [Agensi](https://agensi.io/skills/workbench-pro-research-data-claude-code) |
+| Complete Builder | $42 · [Contra](https://contra.com/products/i2tPm4I5) | $49 · [Contra](https://contra.com/products/hVdiq7cp) |
+
 ### Role-specific commercial packages
 
 | Package | Professional outcomes |
